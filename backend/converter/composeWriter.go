@@ -56,7 +56,7 @@ func writeHeader(b *strings.Builder, topo Topology) error {
 	b.WriteString(`x-netem-env: &netem_env
   DELAY_MEAN: 0.1ms
   DELAY_JITTER: 0ms
-  LOSS: 0%
+  LOSS: 1%
   RATE: 50mbit
 
 services:
