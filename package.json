@@ -3,22 +3,18 @@
     "lint": "npm run lint:frontend && npm run lint:backend",
     "lint:frontend": "npm --prefix frontend run lint",
     "lint:backend": "npm --prefix backend run lint",
-
     "test": "npm run test:frontend && npm run test:backend && npm run test:go",
     "test:frontend": "npm --prefix frontend test",
     "test:backend": "npm --prefix backend test",
     "test:go": "cd backend/converter && go test ./... && cd ../runner && go test ./...",
-
     "install:all": "npm run install:frontend && npm run install:backend",
     "install:frontend": "npm --prefix frontend install",
     "install:backend": "npm --prefix backend install",
-
     "start": "concurrently \"npm run start:frontend\" \"npm run start:backend\"",
     "start:frontend": "npm --prefix frontend run dev",
     "start:backend": "node backend/server.js"
   },
-
   "devDependencies": {
-    "concurrently": "^10.0.5"
+    "concurrently": "^10.0.6"
   }
 }
